@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
+    "ip": "9257818712.aternos.me",
     "port": 63278,
-    "version": "",
+    "version":1.21.11"",
     "try-creative": false
   },
   "position": {
